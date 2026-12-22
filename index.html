@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dfe8f8">
+  <title>SONORA — 음악을 위한 공간</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="music.css">
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="glass-nav">
+    <a class="brand" href="#top"><span class="brand-mark"><span></span></span><span>SONORA</span></a>
+    <nav aria-label="주요 메뉴"><a class="active" href="#discover">디스커버</a><a href="#mixes">믹스</a><a href="#library">내 라이브러리</a></nav>
+    <button class="profile-button" id="profileButton" type="button"><span class="profile-orb">S</span><span>나의 공간</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR SPACE TO LISTEN</p>
+        <h1>잠깐 멈춰,<br><em>귀 기울이는 순간.</em></h1>
+        <p class="hero-description">오늘의 기분을 위한 소리.<br>나만의 속도로 발견하는 새로운 음악.</p>
+        <a class="button glass-button" href="#mixes">오늘의 믹스 듣기 <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-disc"><div class="disc-inner"><span class="disc-center"></span></div></div>
+        <div class="floating-note note-one">♪</div><div class="floating-note note-two">♫</div>
+        <div class="hero-caption"><span>SONORA SELECTS</span><strong>Vol. 08 — Blue Hour</strong></div>
+      </div>
+      <div class="hero-foot"><span>01 / 04</span><span>SCROLL TO EXPLORE ↓</span><span>SONORA · ORIGINALS</span></div>
+    </section>
+
+    <section class="mix-section" id="mixes">
+      <div class="section-heading"><div><p class="eyebrow">MADE FOR THIS MOMENT</p><h2>지금, 이런 기분</h2></div><span class="text-link">CC0 · PUBLIC DOMAIN AUDIO</span></div>
+      <div class="mix-grid">
+        <button class="mix-card mix-blue" data-track="0" type="button"><span class="mix-art"><span class="sun"></span><span class="horizon"></span></span><span class="mix-meta"><span><strong>Blue Hour</strong><small>해 질 무렵의 느린 호흡</small></span><i>▶</i></span></button>
+        <button class="mix-card mix-peach" data-track="1" type="button"><span class="mix-art"><span class="flower">✳</span><span class="tiny-orb"></span></span><span class="mix-meta"><span><strong>Soft Focus</strong><small>오후를 채우는 따뜻한 결</small></span><i>▶</i></span></button>
+        <button class="mix-card mix-lilac" data-track="2" type="button"><span class="mix-art"><span class="moon"></span><span class="star star-a">✦</span><span class="star star-b">✧</span></span><span class="mix-meta"><span><strong>Afterglow</strong><small>하루 끝, 조용한 여운</small></span><i>▶</i></span></button>
+        <button class="mix-card mix-green" data-track="3" type="button"><span class="mix-art"><span class="leaf leaf-a"></span><span class="leaf leaf-b"></span><span class="leaf leaf-c"></span></span><span class="mix-meta"><span><strong>Slow Morning</strong><small>천천히 시작하는 아침</small></span><i>▶</i></span></button>
+      </div>
+      <p class="license-note">음원: John Oestmann, <a href="https://archive.org/details/diskdriveambient" target="_blank" rel="noreferrer">Disk Drive Ambient</a> · CC0 1.0 · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noreferrer">라이선스 보기</a></p>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading"><div><p class="eyebrow">YOUR LISTENING SPACE</p><h2>나의 라이브러리</h2></div><button id="shareButton" class="text-link button-reset" type="button">현재 믹스 공유 ↗</button></div>
+      <div class="library-columns">
+        <article class="library-panel"><div class="library-panel-head"><h3>저장한 믹스</h3><span id="savedCount">0</span></div><div id="savedTracks" class="track-list"></div></article>
+        <article class="library-panel"><div class="library-panel-head"><h3>최근 재생</h3><button class="clear-button" id="clearHistory" type="button">기록 지우기</button></div><div id="historyTracks" class="track-list"></div></article>
+      </div>
+    </section>
+
+    <section class="player-section" id="about">
+      <div class="player-intro"><p class="eyebrow">A LITTLE ROOM FOR SOUND</p><h2>재생하고,<br><em>천천히 머물러요.</em></h2><p>브라우저가 만들어내는 잔잔한 신스 사운드와 함께 쉬어가세요.</p></div>
+      <div class="player-glass">
+        <div class="player-cover" id="playerCover"><span class="cover-glow"></span><span class="cover-ring"></span><span class="cover-center">S</span></div>
+        <div class="player-content">
+          <div class="now-playing"><span class="live-dot"></span><span>NOW PLAYING</span><button id="likeButton" class="like-button" type="button" aria-label="좋아요">♡</button></div>
+          <h3 id="trackTitle">Blue Hour</h3><p id="trackArtist">Sonora Original · Ambient</p>
+          <div class="visualizer" id="visualizer" aria-hidden="true"></div>
+          <div class="timeline"><span id="elapsed">0:00</span><input id="seekBar" type="range" min="0" max="100" value="0" aria-label="재생 위치" aria-valuetext="0:00"><span id="duration">0:00</span></div>
+          <div class="player-controls"><button id="shuffleButton" class="small-control" type="button" aria-label="셔플 재생" title="셔플">⤨</button><button id="previousButton" class="control-button" type="button" aria-label="이전 곡" title="이전 곡">⏮</button><button id="playButton" class="play-button" type="button" aria-label="재생" title="재생 또는 일시정지">▶</button><button id="nextButton" class="control-button" type="button" aria-label="다음 곡" title="다음 곡">⏭</button><button id="repeatButton" class="small-control" type="button" aria-label="반복 끔" title="반복 끔">↻</button></div>
+          <div class="audio-settings"><label>음량 <input id="volumeSlider" type="range" min="0" max="100" value="70" aria-label="음량"></label><label>EQ <select id="eqPreset" aria-label="이퀄라이저 프리셋"><option value="flat">기본</option><option value="warm">따뜻하게</option><option value="bright">선명하게</option><option value="bass">저음 강조</option></select></label><label class="toggle-label"><input id="crossfadeToggle" type="checkbox" checked> 크로스페이드</label></div>
+          <div class="player-actions"><button id="saveTrackButton" class="action-pill" type="button">＋ 플레이리스트 저장</button><button id="playerShareButton" class="action-pill" type="button">공유</button></div>
+          <p class="keyboard-help">Space 재생/일시정지 · ← 이전 곡 · → 다음 곡</p>
+        </div>
+      </div>
+    </section>
+    <section class="insights-section">
+      <div><p class="eyebrow">YOUR LISTENING INSIGHTS</p><h2>나의 청취 기록</h2></div>
+      <div class="insight-grid"><div><span>재생 횟수</span><strong id="playCount">0</strong></div><div><span>들은 시간</span><strong id="listenedTime">0분</strong></div><div><span>저장한 믹스</span><strong id="insightSaved">0</strong></div></div>
+      <details class="health-details"><summary>이 브라우저의 오류 진단 기록 <span id="errorCount">0</span></summary><ol id="errorLog"></ol><button id="clearErrors" class="clear-button" type="button">오류 기록 지우기</button><p>통계와 오류 기록은 이 브라우저에만 저장되며 서버로 전송되지 않습니다.</p></details>
+    </section>
+    <section class="quote-section"><p class="eyebrow">A NOTE TO SELF</p><p class="quote">“Sometimes the most productive thing<br>you can do is relax.”</p><span>— MARK BLACK</span></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark"><span></span></span><span>SONORA</span></a><span>소리에 머무는 작은 공간</span><a href="https://archive.org/details/diskdriveambient" target="_blank" rel="noreferrer">음원 크레딧 · CC0</a><span>© 2026 SONORA STUDIO</span></footer>
+  <aside id="miniPlayer" class="mini-player" aria-label="미니 플레이어" hidden>
+    <div class="mini-track"><div class="mini-cover">S</div><div><strong id="miniTitle">Blue Hour</strong><span>SONORA · CC0</span></div></div>
+    <button id="miniPrevious" type="button" aria-label="이전 곡">⏮</button><button id="miniPlay" class="mini-play" type="button" aria-label="일시정지">Ⅱ</button><button id="miniNext" type="button" aria-label="다음 곡">⏭</button>
+    <div class="mini-progress"><span id="miniElapsed">0:00</span><input id="miniSeek" type="range" min="0" max="100" value="0" aria-label="미니 플레이어 재생 위치"><span id="miniDuration">0:00</span></div>
+    <button id="miniClose" type="button" aria-label="미니 플레이어 닫기">×</button>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="music-player.js"></script>
+</body>
+</html>
